@@ -1,0 +1,1083 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+:root {
+  --primary: #e85d8e;
+  --secondary: #f8a5c2;
+  --background: #ffffff;
+  --card: #ffffff;
+  --text: #333333;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 6%;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary);
+}
+
+button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  background: #fce0ea;
+  color: #b83267;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+main {
+  padding: 30px 6%;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+.hero {
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f8a5c2, #fce4ec, #ffd6e5);
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #8e2853;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #71334e;
+  margin-bottom: 25px;
+  max-width: 550px;
+  line-height: 1.6;
+}
+
+.primary-btn {
+  background: var(--primary);
+  color: white;
+  padding: 13px 25px;
+  font-weight: bold;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.feature-card {
+  background: var(--card);
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card h3 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  line-height: 1.6;
+}
+
+#page-planner h1,
+#page-favourites h1,
+.about-content h1 {
+  color: var(--primary);
+  margin-bottom: 15px;
+}
+
+#page-planner>p {
+  margin-bottom: 20px;
+}
+
+.occasion-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.occasion-card {
+  background: var(--card);
+  color: var(--text);
+  padding: 22px 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border: 2px solid transparent;
+  box-shadow: var(--shadow);
+}
+
+.occasion-card:hover,
+.occasion-card.selected {
+  border-color: var(--primary);
+  background: #ffe3ed;
+  color: #b83267;
+}
+
+.preferences {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.preferences div,
+.manual-controls div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-weight: bold;
+}
+
+select {
+  padding: 11px;
+  min-width: 170px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--text);
+}
+
+.outfit-section,
+.manual-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: var(--card);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.outfit-section h2,
+.manual-section h2 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+#look-number {
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.outfit-preview {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.clothing-card {
+  background: var(--background);
+  padding: 20px 10px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.clothing-card .clothing-emoji {
+  font-size: 45px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.clothing-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.clothing-card p {
+  font-size: 13px;
+  color: #888;
+}
+
+.outfit-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.manual-section p {
+  margin-bottom: 20px;
+}
+
+.manual-controls {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.favourites-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.favourite-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.favourite-card h3 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.favourite-card button {
+  margin-top: 15px;
+}
+
+.about-content {
+  background: var(--card);
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  line-height: 1.8;
+}
+
+.about-content h2 {
+  color: var(--primary);
+  margin: 25px 0 10px;
+}
+
+.about-content ul {
+  padding-left: 25px;
+}
+
+.toast {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #333;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  display: none;
+  z-index: 200;
+}
+
+body.dark-mode {
+  --background: #1c1c27;
+  --card: #292938;
+  --text: #f5f5f5;
+  --primary: #f47ba8;
+  --shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-mode .hero {
+  background: linear-gradient(135deg, #553047, #38283d);
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .hero p {
+  color: #ffffff;
+}
+
+body.dark-mode .occasion-card:hover,
+body.dark-mode .occasion-card.selected {
+  background: #553047;
+  color: white;
+}
+
+body.dark-mode .clothing-card {
+  background: #383849;
+}
+
+@media (max-width: 900px) {
+  .occasion-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .outfit-preview,
+  .manual-controls {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .favourites-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .top-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .occasion-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .outfit-preview,
+  .manual-controls,
+  .favourites-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .preferences {
+    flex-direction: column;
+  }
+
+  .outfit-buttons {
+    flex-direction: column;
+  }
+
+  .outfit-buttons button {
+    width: 100%;
+  }
+
+  .about-content {
+    padding: 20px;
+  }
+}
+
+/* DressCode Digital Wardrobe */
+.wardrobe-heading h1 { color: var(--primary); margin-bottom: 10px; }
+.wardrobe-heading p, .wardrobe-list-heading p { color: #888; line-height: 1.6; }
+.wardrobe-upload-panel {
+  margin: 25px 0 35px; padding: 28px; background: var(--card);
+  border: 1px dashed var(--secondary); border-radius: 18px; box-shadow: var(--shadow);
+}
+.wardrobe-upload-copy { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+.wardrobe-upload-copy h2, .wardrobe-list-heading h2 { color: var(--primary); margin-bottom: 6px; }
+.wardrobe-upload-copy p { color: #888; line-height: 1.5; }
+.wardrobe-upload-icon {
+  display: grid; place-items: center; width: 54px; height: 54px; flex: 0 0 54px;
+  border-radius: 16px; background: #fce0ea; color: #b83267; font-size: 30px;
+}
+.wardrobe-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+#wardrobe-image { max-width: 220px; color: var(--text); }
+.wardrobe-controls select, .wardrobe-controls input[type="text"] {
+  min-width: 150px; padding: 12px; border: 1px solid #e5cbd5;
+  border-radius: 8px; background: var(--background); color: var(--text);
+}
+.file-picker {
+  display: inline-block; padding: 12px 16px; border-radius: 8px;
+  background: #fce0ea; color: #b83267; cursor: pointer;
+}
+.wardrobe-note { margin-top: 16px; color: #888; font-size: 13px; }
+.wardrobe-list-heading {
+  display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-bottom: 18px;
+}
+.secondary-btn { background: var(--card); border: 1px solid var(--secondary); }
+.wardrobe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 20px; }
+.wardrobe-item-card { overflow: hidden; background: var(--card); border-radius: 14px; box-shadow: var(--shadow); }
+.wardrobe-item-card > img {
+  display: block; width: 100%; height: 210px; object-fit: cover; background: var(--background);
+}
+.wardrobe-item-info { padding: 14px; }
+.wardrobe-item-info > span {
+  color: var(--primary); font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;
+}
+.wardrobe-item-info h3 { margin: 7px 0 12px; overflow-wrap: anywhere; }
+.remove-wardrobe-item { background: #ffe8ef; color: #a82e60; }
+.clothing-photo {
+  display: block; width: 100%; height: 145px; object-fit: cover; border-radius: 9px; margin-bottom: 12px;
+}
+.fav-item img {
+  display: block; width: 100%; height: 85px; object-fit: cover; border-radius: 8px; margin-bottom: 7px;
+}
+.empty-state { grid-column: 1 / -1; }
+body.dark-mode .wardrobe-upload-icon, body.dark-mode .file-picker,
+body.dark-mode .remove-wardrobe-item { background: #553047; color: #fff; }
+body.dark-mode .wardrobe-upload-copy p, body.dark-mode .wardrobe-heading p,
+body.dark-mode .wardrobe-list-heading p, body.dark-mode .wardrobe-note { color: #ccc; }
+@media (max-width: 650px) {
+  .wardrobe-list-heading { align-items: flex-start; flex-direction: column; }
+  .wardrobe-controls { align-items: stretch; flex-direction: column; }
+  .wardrobe-controls > *, #wardrobe-image { width: 100%; max-width: 100%; }
+}
+
+
+/* DressCode fixed white theme */
+:root {
+  --background: #ffffff;
+  --card: #ffffff;
+  --text: #222222;
+}
+body { background: #ffffff !important; color: #222222 !important; }
+.top-header { background: #ffffff !important; }
+.feature-card, .outfit-section, .manual-section, .wardrobe-upload-panel,
+.clothing-card, .favourite-card, .about-content { background: #ffffff; }
+@media (max-width: 760px) {
+  .top-header { flex-direction: column; gap: 15px; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .hero h1 { font-size: 30px; }
+  .preferences, .manual-controls { grid-template-columns: 1fr; }
+}
+
+
+
+/* ==========================================
+   DRESSCODE PREMIUM FASHION UI
+   Inspired by the reference screenshot
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --primary: #9a617f;
+  --secondary: #ead9e1;
+  --background: #f8f5f2;
+  --card: #ffffff;
+  --text: #25232a;
+  --muted: #89838a;
+  --line: #eee8e5;
+  --shadow: 0 12px 34px rgba(55, 40, 42, .07);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f8f5f2 !important;
+  color: #25232a !important;
+  font-family: 'DM Sans', Arial, sans-serif !important;
+}
+
+.top-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-height: 76px;
+  padding: 12px clamp(18px, 5vw, 76px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: rgba(255, 255, 255, .94) !important;
+  border-bottom: 1px solid #eee8e5;
+  box-shadow: 0 4px 20px rgba(55, 40, 42, .035);
+  backdrop-filter: blur(14px);
+}
+
+.logo {
+  color: #25232a !important;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.top-header nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 6px;
+  border: 1px solid #f0e9eb;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.top-header .nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 16px;
+  border-radius: 999px;
+  color: #4d4850 !important;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.top-header .nav-link:hover,
+.top-header .nav-link.active {
+  background: #f7edf2;
+  color: #915775 !important;
+}
+
+main {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  padding: 36px clamp(18px, 4.5vw, 68px) 70px;
+}
+
+.page {
+  animation: dresscodeFade .28s ease;
+}
+
+@keyframes dresscodeFade {
+  from { opacity: .5; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2, h3 {
+  color: #28242a;
+}
+
+#page-planner > h1,
+#page-favourites > h1,
+.wardrobe-heading h1,
+.about-content h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #28242a !important;
+  font-size: clamp(28px, 3vw, 39px);
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+#page-planner > p,
+#favourite-summary,
+.wardrobe-heading p {
+  color: #817b80;
+  line-height: 1.7;
+}
+
+.hero {
+  min-height: 330px;
+  align-items: flex-start;
+  text-align: left;
+  padding: clamp(32px, 6vw, 76px);
+  border: 1px solid #eee6e2;
+  border-radius: 24px;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.94), rgba(255,255,255,.45)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800&auto=format&fit=crop') center 42%/cover;
+  box-shadow: var(--shadow);
+}
+
+.hero h1 {
+  max-width: 620px;
+  color: #332a30 !important;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.12;
+}
+
+.hero p {
+  max-width: 500px;
+  color: #62575e !important;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+button,
+.primary-btn {
+  border-radius: 999px;
+  border: 1px solid #e9dce2;
+  background: #f6edf1;
+  color: #85546f;
+  font-weight: 600;
+  box-shadow: none;
+  transition: transform .2s, background .2s, box-shadow .2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #f0e1e8;
+  box-shadow: 0 7px 18px rgba(100, 65, 85, .09);
+}
+
+.primary-btn {
+  padding: 13px 23px;
+  background: #8e5c78;
+  border-color: #8e5c78;
+  color: #fff;
+}
+
+.primary-btn:hover {
+  background: #75465f;
+  color: #fff;
+}
+
+.features {
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.feature-card,
+.outfit-section,
+.manual-section,
+.wardrobe-upload-panel,
+.about-content {
+  background: #fff !important;
+  border: 1px solid #eee8e5;
+  border-radius: 19px;
+  box-shadow: var(--shadow);
+}
+
+.feature-card {
+  padding: 25px;
+  text-align: left;
+}
+
+.feature-card h3 {
+  color: #86556f !important;
+  font-size: 16px;
+}
+
+.feature-card p {
+  color: #817b80;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.occasion-container {
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.occasion-card {
+  min-height: 58px;
+  padding: 14px;
+  background: #fff !important;
+  border: 1px solid #eee5e8;
+  border-radius: 14px;
+  color: #4b444b !important;
+  font-size: 13px;
+  box-shadow: 0 4px 15px rgba(55, 40, 42, .035);
+}
+
+.occasion-card:hover,
+.occasion-card.selected {
+  background: #f8edf2 !important;
+  border-color: #c99eb4;
+  color: #895671 !important;
+}
+
+.preferences {
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.preferences div,
+.manual-controls div {
+  gap: 8px;
+}
+
+label {
+  color: #625a61;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+select,
+input[type="text"] {
+  min-height: 43px;
+  padding: 10px 13px;
+  border: 1px solid #e9e2e4;
+  border-radius: 11px;
+  background: #fff;
+  color: #39333a;
+  outline: none;
+}
+
+select:focus,
+input:focus {
+  border-color: #bd91a8;
+  box-shadow: 0 0 0 3px rgba(189,145,168,.12);
+}
+
+.outfit-section,
+.manual-section {
+  padding: clamp(18px, 3vw, 30px);
+  margin-top: 24px;
+}
+
+.outfit-section h2,
+.manual-section h2 {
+  color: #302a30 !important;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+}
+
+#look-number {
+  color: #9b9298;
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.outfit-preview {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.clothing-card {
+  padding: 18px 12px;
+  border: 1px solid #eee8e5;
+  border-radius: 15px;
+  background: #fbf8f7 !important;
+  color: #302a30;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.clothing-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.clothing-card .clothing-emoji {
+  display: block;
+  margin: 12px 0;
+  font-size: 39px;
+}
+
+.clothing-card h3 {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.clothing-card p {
+  color: #938991;
+  font-size: 11px;
+}
+
+.outfit-buttons {
+  gap: 10px;
+}
+
+.dresscode-photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  margin: 25px 0 !important;
+}
+
+.dresscode-photo-card {
+  overflow: hidden;
+  border: 1px solid #eee7e3 !important;
+  border-radius: 19px !important;
+  background: #fff !important;
+  box-shadow: 0 8px 25px rgba(55, 40, 42, .06) !important;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.dresscode-photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(55, 40, 42, .11) !important;
+}
+
+.dresscode-photo-card img {
+  width: 100%;
+  height: 300px !important;
+  object-fit: cover;
+  background: #eee7e1;
+}
+
+.dresscode-photo-info {
+  padding: 16px !important;
+}
+
+.dresscode-photo-info small {
+  color: #a07c8f;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.dresscode-photo-info h4 {
+  color: #29252b;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 8px 0 12px !important;
+}
+
+.dresscode-photo-info a {
+  color: #8e5c78 !important;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.dresscode-photo-info a:hover {
+  text-decoration: underline;
+}
+
+.dresscode-photo-detail {
+  padding: 20px !important;
+  border: 1px solid #eee7e3 !important;
+  border-radius: 18px !important;
+  background: #fff !important;
+}
+
+.dresscode-photo-detail h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.dresscode-photo-detail img {
+  width: min(100%, 360px) !important;
+}
+
+.manual-controls {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.favourites-grid,
+.wardrobe-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.favourite-card,
+.wardrobe-item-card {
+  overflow: hidden;
+  border: 1px solid #eee7e3;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.favourite-card h3 {
+  color: #80536b !important;
+}
+
+.about-content {
+  padding: clamp(22px, 4vw, 40px);
+}
+
+.toast {
+  border-radius: 999px;
+  background: #332b31;
+  box-shadow: var(--shadow);
+}
+
+body.dark-theme,
+body.dark-mode {
+  background: #f8f5f2 !important;
+  color: #25232a !important;
+}
+
+@media (max-width: 900px) {
+  .top-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .outfit-preview,
+  .manual-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dresscode-photo-gallery,
+  .favourites-grid,
+  .wardrobe-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 620px) {
+  .top-header {
+    padding: 13px 15px;
+    gap: 12px;
+  }
+
+  .top-header nav {
+    width: 100%;
+    border-radius: 18px;
+    gap: 3px;
+  }
+
+  .top-header .nav-link {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  main {
+    padding: 22px 15px 50px;
+  }
+
+  .hero {
+    min-height: 300px;
+    padding: 28px 22px;
+  }
+
+  .features,
+  .outfit-preview,
+  .manual-controls,
+  .dresscode-photo-gallery,
+  .favourites-grid,
+  .wardrobe-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .dresscode-photo-card img {
+    height: 280px !important;
+  }
+
+  .occasion-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+
+/* ==========================================
+   DRESSCODE - OUTFIT PREVIEW CARD FIX
+   Replaces plain stacked clothing text
+   with clean premium cards
+   ========================================== */
+
+#outfit-preview {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 25px 0;
+    width: 100%;
+}
+
+#outfit-preview .clothing-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 190px;
+    padding: 22px 12px;
+    background: #fffaf9 !important;
+    border: 1px solid #f0e2e8 !important;
+    border-radius: 18px !important;
+    box-shadow: 0 5px 20px rgba(120, 75, 95, 0.07);
+    transition: all .3s ease;
+}
+
+#outfit-preview .clothing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(120, 75, 95, 0.13);
+    border-color: #d8afc2 !important;
+}
+
+#outfit-preview .clothing-card small {
+    color: #a4778e !important;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+#outfit-preview .clothing-emoji {
+    font-size: 38px !important;
+    margin: 15px 0 !important;
+}
+
+#outfit-preview .clothing-card h3 {
+    color: #45333e !important;
+    font-size: 14px !important;
+    font-weight: 700;
+    margin: 5px 0 !important;
+}
+
+#outfit-preview .clothing-card p {
+    color: #a18d98 !important;
+    font-size: 11px;
+    margin: 5px 0;
+}
+
+#outfit-title {
+    color: #86556f !important;
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+}
+
+#look-number {
+    display: inline-block;
+    padding: 7px 13px;
+    background: #f8edf2;
+    color: #9b6682 !important;
+    border-radius: 20px;
+}
+
+@media (max-width: 700px) {
+    #outfit-preview {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 400px) {
+    #outfit-preview {
+        grid-template-columns: 1fr;
+    }
+}
